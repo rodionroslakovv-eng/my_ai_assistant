@@ -1,0 +1,19 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+*.iml
+.idea/
+# Платформенные папки создаются командой `flutter create .` (см. README)
+ios/
+web/
+linux/
+macos/
+windows/
+# Секреты
+.env
+backend/node_modules/
+backend/data/
